@@ -1,0 +1,1 @@
+For streaming data windows, conversation memory for agents, and rolling logs. Basic zero-dependency Python, NumPy conversion to arrays and tensors will arrive down the line after foundational optimizations are complete.
